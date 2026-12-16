@@ -1,6 +1,6 @@
 # Presentación en Gamma
 
-- **Enlace público de Gamma:**
+- **Enlace público de Gamma:**https://gamma.app/docs/El-bullying-en-la-escuela-secundaria-prevenir-acompanar-y-constru-af28f43nolnu579
 
 ## Estructura obligatoria (5 láminas)
 1. Portada (tema, nombre, carrera)
